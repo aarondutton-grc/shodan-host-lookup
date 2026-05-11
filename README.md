@@ -64,7 +64,7 @@ pip install shodan python-dotenv
 
 1. Clone the repository:
    ```
-   git clone https://github.com/aarondutton/shodan-host-lookup.git
+   git clone https://github.com/aarondutton-grc/shodan-host-lookup.git
    cd shodan-host-lookup
    ```
 
